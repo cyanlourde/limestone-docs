@@ -1,0 +1,144 @@
+# Limestone
+
+> Decentralized blogging platform with Cardano wallet authentication
+
+---
+
+## Overview
+
+Limestone is a Medium/Substack alternative that uses Cardano wallets for authentication. No passwords, no email—your wallet is your identity.
+
+**Category:** Publishing / Content Platform  
+**Blockchain:** Cardano  
+**Wallet Support:** Lace, Eternl (CIP-30)  
+**License:** AGPL-3.0 (Open Source)
+
+---
+
+## Links
+
+| Resource | URL |
+|----------|-----|
+| **Live Site** | [limestone-prod.vercel.app](https://limestone-prod-l4enmr27d-matthew-plourdes-projects.vercel.app) |
+| **GitHub** | [github.com/cyanlourde/limestone-prod](https://github.com/cyanlourde/limestone-prod) |
+| **Twitter/X** | [@cyanlourde](https://twitter.com/cyanlourde) |
+
+---
+
+## Features
+
+### Authentication
+- **Cardano Wallet Login** — Connect with Lace or Eternl via CIP-30
+- **No Passwords** — Wallet address = user identity
+- **Persistent Sessions** — Stay logged in across browser sessions
+- **No Email Required** — Zero traditional auth friction
+
+### Multi-Author System
+- Create multiple author personas under one wallet
+- Separate professional/personal identities
+- Pseudonymous publishing
+- Primary author auto-detection
+
+### Organizations
+- Create team/business entities
+- Role-based access (Owner, Admin, Guest)
+- Invite system with expiration + usage limits
+- Post as org while tracking actual author
+
+### Content
+- Rich text editor (Quill)
+- 37 categories (Art → Writing)
+- Auto-calculated reading time
+- Views, likes, comments, shares
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Frontend | React 18 + Vite |
+| Styling | Tailwind CSS |
+| Backend | Supabase (PostgreSQL) |
+| Auth | Cardano CIP-30 |
+| Wallets | Lace, Eternl |
+| Deployment | Vercel |
+| Icons | Lucide React |
+
+---
+
+## Current State (Honest Assessment)
+
+| Component | Status |
+|-----------|--------|
+| Authentication | ✅ Decentralized (wallet-based) |
+| User Identity | ✅ Wallet address ownership |
+| Content Storage | ⚠️ Centralized (Supabase) |
+| Data Sovereignty | ⚠️ Platform-controlled |
+
+**Reality:** Decentralized *authentication*, centralized *storage*. Your wallet proves who you are, but content lives on our database. We're building toward full decentralization.
+
+---
+
+## Roadmap
+
+### Phase 1 — Current ✅
+- Wallet authentication (Lace/Eternl)
+- Multi-author personas
+- Organizations with role-based seats
+- Full CRUD for posts
+
+### Phase 2 — In Progress
+- On-chain verification (optional)
+- Cryptographic proof of authorship
+- Content hashing to Cardano
+
+### Phase 3 — Planned
+- Decentralized storage (IPFS or similar)
+- True content ownership
+- Platform-independent data access
+
+### Phase 4 — Future
+- Mobile wallet support (WalletConnect)
+- Paid subscriptions via ADA
+- DAO governance for platform decisions
+
+---
+
+## Why Limestone?
+
+| Problem | Limestone Solution |
+|---------|-------------------|
+| Platform lock-in | Open source, portable identity |
+| Password fatigue | Wallet = login |
+| Censorship risk | User-owned content (roadmap) |
+| Single identity | Multiple personas per wallet |
+| Team publishing | Organizations with roles |
+
+---
+
+## For Developers
+
+```bash
+# Clone
+git clone https://github.com/cyanlourde/limestone-prod.git
+
+# Install
+npm install
+
+# Run
+npm run dev
+```
+
+**All deployments must be open source** (AGPL-3.0)
+
+---
+
+## Contact
+
+**Builder:** cyanlourde   
+**GitHub:** [cyanlourde](https://github.com/cyanlourde)
+
+---
+
+*Built for writers who want to own their words.*
